@@ -1,79 +1,103 @@
-# 🚀 ApexPlanet Web Development Internship
+# THE INFINITY ARCHIVE
 
-Welcome to my **ApexPlanet Web Development Internship** repository!
+A four-page, responsive web project built using HTML, CSS and JavaScript. The project brings together a fictional technology archive, a hero profile, a personal task manager and a product store.
 
-This repository contains the tasks and projects I completed during my internship, showcasing my practical learning and development skills in frontend web development.
+## Project Overview
 
-## 🛠️ Technologies Used
+**The Infinity Archive** is a technology-inspired website with four connected pages:
+
+1. **Infinity Hub** – The main landing page introducing the archive.
+2. **Hero Profile** – A fictional profile showcasing Alex Starkwell, also known as The Architect.
+3. **J.A.R.V.I.S.** – A personal mission manager for creating, updating and tracking tasks.
+4. **Stark Armory** – A fictional product store with product filtering and a shopping cart.
+
+## Features
+
+### Infinity Hub
+- Responsive landing page
+- Navigation between all four pages
+- Archive sections and featured content
+
+### Hero Profile
+- Fictional character profile
+- Skills and mission history
+- Editorial-style layout
+
+### J.A.R.V.I.S. Task Manager
+- Add new tasks
+- Edit and delete tasks
+- Set task priorities
+- Choose task status:
+  - Not Started
+  - Ongoing
+  - Completed
+- Search and filter tasks
+- Track task statistics
+- Save tasks using LocalStorage
+
+### Stark Armory
+- Product listing cards
+- Search products
+- Filter by category
+- Sort products
+- Add and remove cart items
+- Update product quantities
+- Calculate cart total
+- Save cart data using LocalStorage
+
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Visual Studio Code
-- Git & GitHub
+- Flexbox
+- CSS Grid
+- DOM Manipulation
+- LocalStorage
+- Responsive Web Design
 
-## 📂 Internship Tasks
-
-### 📌 Task 1 – Personal Webpage
-
-A personal webpage dedicated to **Roronoa Zoro** from One Piece, built using HTML, CSS, and JavaScript.
-
-**Features:**
-- Character introduction
-- Structured webpage layout
-- Custom CSS styling
-- JavaScript functionality
-
-### 📌 Task 2 – One Piece Adventure Website
-
-An interactive One Piece-themed website built using HTML, CSS, and JavaScript.
-
-**Features:**
-- Crew registration form with validation
-- Responsive webpage design
-- Crew member registration
-- Memories gallery with image upload
-- Interactive adventure To-Do list
-- Local storage functionality
-
-## 📁 Repository Structure
+## Project Structure
 
 ```text
-ApexPlanet/
+Task-4/
 │
+├── index.html
+├── portfolio.html
+├── todo.html
+├── store.html
 ├── README.md
 │
-├── Task-1/
-│   ├── README.md
-│   ├── index.html
-│   ├── style.css
-│   ├── script.js
-│   └── zoro.jpg
+├── css/
+│   └── style.css
 │
-└── Task-2/
-    ├── README.md
-    ├── index.html
-    ├── style.css
-    ├── script.js
-    └── images/
+└── js/
+    └── script.js
 ```
 
-## 🎯 Internship Goals
+## How to Run
 
-- Improve frontend development skills.
-- Gain practical experience with HTML, CSS, and JavaScript.
-- Build interactive and responsive websites.
-- Understand project organization and version control.
-- Develop real-world web development projects.
+1. Download or clone the repository.
+2. Open the `Task-4` folder in Visual Studio Code.
+3. Open `index.html` in your browser.
+4. Navigate through the website using the navigation bar.
 
-## 👨‍💻 About Me
+You can also use the Live Server extension in Visual Studio Code.
 
-**Santhosh K**
+## Data Storage
 
-Computer Science Engineering Student
+The task manager and shopping cart use browser LocalStorage to retain saved information between page visits.
 
-GitHub: [KSanthosh2007](https://github.com/KSanthosh2007)
+The data is stored locally in the browser and is not connected to a backend database.
+
+## Important Note
+
+The products and character information are fictional demonstrations created for this student project. The store does not process real payments or purchases.
+
+## Project Purpose
+
+This project was developed as part of the **ApexPlanet Web Development Internship – Task 4**, demonstrating multi-page website development, responsive layouts, JavaScript functionality and browser-based data storage.
 
 ---
 
-⭐ Thank you for visiting my ApexPlanet Internship Repository!
+**THE INFINITY ARCHIVE**  
+*Explore beyond the ordinary.*
