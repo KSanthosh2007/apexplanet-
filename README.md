@@ -1,75 +1,110 @@
-# ApexPlanet Web Development Internship
+# CAMPUSLY — LEO College Event Management Platform
 
-This repository contains the projects completed as part of my Web Development Internship at **ApexPlanet Software Pvt. Ltd.**
+CAMPUSLY is a centralized college event management platform developed for LEO College. It simplifies the process of creating, organizing, approving, and participating in college events through a single digital platform.
 
-## Projects
+The platform provides separate dashboards for Students, Teachers, and the Principal, with role-based access and features.
 
-### Task 1 – Character Webpage
-A simple webpage dedicated to Roronoa Zoro from One Piece.
+## Features
 
-**Technologies:** HTML, CSS, JavaScript
+### Student
+- Explore upcoming and completed college events.
+- Register for college events.
+- Submit new event proposals.
+- Track proposal approval status.
+- Explore college clubs.
+- View announcements and notices.
+- Manage event registrations.
 
-### Task 2 – One Piece Website
-A multi-section One Piece-themed website featuring character information, crew details, memories and an interactive adventure task list.
+### Teacher
+- Review student event proposals.
+- Approve or reject event proposals.
+- Create and manage events.
+- Monitor event registrations.
+- Publish announcements.
+- Supervise college activities.
 
-**Features:**
-- Responsive webpage design
-- Navigation sections
-- Registration form validation
-- Memories section
-- Adventure To-Do list with LocalStorage
-
-**Technologies:** HTML, CSS, JavaScript
-
-### Task 3 – Travel Explorer
-A travel-themed website designed to explore destinations through a clean and responsive interface.
-
-**Technologies:** HTML, CSS, JavaScript
-
-### Task 4 – The Infinity Archive
-A four-page technology-inspired website featuring a landing page, fictional hero profile, J.A.R.V.I.S. task manager and Stark Armory product store.
-
-**Features:**
-- Four interconnected webpages
-- Responsive design
-- Task management with priority and status options
-- Search and filtering
-- LocalStorage integration
-- Product catalogue and shopping cart
-
-**Technologies:** HTML5, CSS3, JavaScript, Flexbox, CSS Grid, LocalStorage
-
-## Repository Structure
-
-```text
-apexplanet-/
-│
-├── Task-1/
-├── Task-2/
-├── Task-3/
-├── Task-4/
-│   ├── css/
-│   ├── js/
-│   ├── index.html
-│   ├── portfolio.html
-│   ├── todo.html
-│   ├── store.html
-│   └── README.md
-│
-└── README.md
-```
+### Principal
+- Publish official college events.
+- Manage all college events.
+- Monitor student proposals.
+- View event management statistics.
+- Publish official announcements.
+- Oversee college event activities.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Responsive Web Design
-- DOM Manipulation
-- Browser LocalStorage
+- LocalStorage
+- SessionStorage
 
-## About
+## Project Structure
 
-This repository represents my learning journey and practical experience in frontend web development through the ApexPlanet Web Development Internship.
+```text
+CAMPUSLY/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   └── images/
+│
+└── README.md
+```
 
-**Developed by:** Santhosh K
+## Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Open the Project
+
+Open the CAMPUSLY folder in Visual Studio Code.
+
+### 3. Run the Application
+
+- Open `index.html`.
+- Right-click and select **Open with Live Server**.
+- The application will open in your browser.
+
+## Demo User Roles
+
+The application supports three demo roles:
+
+- Student
+- Teacher
+- Principal
+
+Use the role selection available on the login page to explore the different dashboards and permissions.
+
+## Data Storage
+
+This frontend prototype uses browser LocalStorage to save application data and SessionStorage to manage demo login sessions.
+
+Data is stored locally in the browser and is not synchronized between different users or devices.
+
+## Future Enhancements
+
+- Backend integration using Java Spring Boot or Node.js.
+- MySQL or MongoDB database integration.
+- Secure authentication and authorization.
+- Real-time notifications.
+- Email notifications for event updates.
+- Centralized college event analytics.
+
+## Project Purpose
+
+CAMPUSLY aims to improve communication and coordination between students, teachers, and college administration by providing a centralized platform for managing campus events.
+
+---
+
+**Developed as part of the ApexPlanet Web Development Internship.**
+
+**Institution:** LEO College
+
+**Project:** CAMPUSLY — College Event Management Platform
